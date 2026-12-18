@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+# Installed dependencies and Python runtime files
+backend/venv/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+
+# Local tooling output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+frontend/dist/
